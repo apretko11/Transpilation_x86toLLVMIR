@@ -1,0 +1,10 @@
+model_name_or_path: adpretko/x86-to-llvm-o0_epoch3-AMD
+template: qwen
+infer_backend: vllm 
+vllm_maxlen: 32768
+infer_dtype: bfloat16
+vllm_gpu_util: 0.9
+
+# Added fields for API mode
+#api_port: 8003         # must match your shell script
+#model_name: llvmir      # friendly name for API (optional but helpful)
